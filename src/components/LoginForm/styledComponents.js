@@ -6,8 +6,7 @@ export const LoginFormContainer = styled.div`
   justify-content: center;
   align-items: center;
   height: 100vh;
-  width: 90%;
-  max-width: 1140px;
+  width: 100%;
   margin: auto;
   background-color: ${props => (props.isDarkTheme ? '#313131' : '#ffffff')};
 `
